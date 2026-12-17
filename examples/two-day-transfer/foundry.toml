@@ -1,0 +1,6 @@
+[profile.default]
+solc = "0.8.36"
+auto_detect_solc = false
+via_ir = true
+optimizer = true
+bytecode_hash = "none"
