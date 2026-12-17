@@ -22,6 +22,7 @@ and policies. Interact and MiniScript enforce those rules when executing actions
 | [src/](src/) | Tenant factories, registry, execution engine, accounts, and supporting contracts |
 | [src/registry/](src/registry/) | Shared storage, capabilities, timelocks, and registry facets |
 | [packages/interfaces/src/](packages/interfaces/src/) | Solidity integration interfaces and ABI types |
+| [examples/two-day-transfer/](examples/two-day-transfer/) | ETH transfers with a two-day cancellation window |
 | [config/terms/chainwall-V2.md](config/terms/chainwall-V2.md) | Protocol terms and conditions |
 | [doc/registry-containment.json](doc/registry-containment.json) | Registry selector inventory and pause policies |
 | [foundry.toml](foundry.toml) | Compiler settings and build profiles |
